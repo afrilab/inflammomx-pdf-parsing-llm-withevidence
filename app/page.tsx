@@ -355,7 +355,6 @@ function detectSectionTitle(line: string): string | null {
     [/^discussion$/i, "Discussion"],
     [/^conclusions?$/i, "Conclusion"],
     [/^data availability/i, "Data Availability"],
-    [/^references$/i, "References"],
   ];
 
   for (const [regex, name] of rules) {
